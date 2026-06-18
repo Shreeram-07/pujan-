@@ -1,0 +1,1 @@
+print('saroj is gay.')
